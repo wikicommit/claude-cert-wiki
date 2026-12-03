@@ -10,3 +10,4 @@ comments: false
 - [[EducationalOccupationalCredential/claude-certified-architect-professional]]
 - [[EducationalOccupationalCredential/claude-certified-associate-foundations]]
 - [[EducationalOccupationalCredential/claude-certified-developer-foundations]]
+- [[EducationalOccupationalCredential/claude-certified-developer-professional]]
