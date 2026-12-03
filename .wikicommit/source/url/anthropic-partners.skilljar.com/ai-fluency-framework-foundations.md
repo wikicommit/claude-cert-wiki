@@ -7,14 +7,18 @@ source:
   lang: 'en'
 
 schema:
-status: pending
-last_generated_at:
+status: generated
+last_generated_at: '2026-12-03'
 extracted_tokens: 2245
-generated_pages: []
+generated_pages:
+- .wikicommit/entity/en/Course/ai-fluency-framework-foundations.md
 failed_pages: []
 ---
 
+## Summary
 
-## Deferred Reason
+AI Fluency: Framework & Foundations is a free course on Anthropic's partner learning platform, created by Anthropic with Prof. Joseph Feller (University College Cork) and Prof. Rick Dakan (Ringling College), that teaches practical skills for interacting with AI effectively, efficiently, ethically and safely, and is described as suitable both for people new to Claude and for experienced AI practitioners. Its curriculum introduces AI fluency and the 4D Framework, with deep dives on generative AI and on prompting techniques, and works through Delegation, Description, Discernment (including the Description-Discernment loop) and Diligence. Learners who finish can take a final assessment and receive a certificate of completion.
 
-Pass 2b type candidate awaiting a person: schema:Course. Motivating entity: "AI Fluency: Framework & Foundations" (a named, free Anthropic Partner Academy course built with Prof. Joseph Feller and Prof. Rick Dakan that teaches the 4D Framework of Delegation, Description, Discernment and Diligence, with a stated curriculum, a final assessment and a certificate of completion). schema:Course's description/provider/syllabusSections/teaches/coursePrerequisites/educationalCredentialAwarded properties map onto the course's stated purpose, audience, prerequisites and curriculum directly, whereas the installed schema:DefinedTerm would treat a specific named course as an abstract term and schema:HowTo would misread a curriculum as reader-followed steps; schema:EducationalOccupationalCredential's own granularity rule says a preparatory course is not the credential.
+## Generation Notes
+
+.wikicommit/entity/en/Course/ai-fluency-framework-foundations.md: the page this run wrote does not answer reader question 7 (how it stands among related courses).
