@@ -7,14 +7,19 @@ source:
   lang: 'en'
 
 schema:
-status: pending
-last_generated_at:
+status: generated
+last_generated_at: '2026-12-03'
 extracted_tokens: 1930
-generated_pages: []
+generated_pages:
+- .wikicommit/entity/en/Course/ai-capabilities-and-limitations.md
 failed_pages: []
 ---
 
+## Summary
 
-## Deferred Reason
+AI Capabilities and Limitations is a free introductory course on Anthropic's partner learning platform that gives learners a working mental model of how modern generative AI systems behave and why. It is presented as the companion to the 4D Framework course: where that course teaches the human competencies of Delegation, Description, Discernment and Diligence, this one teaches the machine properties those competencies respond to, through units on next token prediction, knowledge, working memory and steerability, a closing unit on when properties collide, and a course quiz. By the end, learners should be able to recognize which kind of unexpected output they are looking at, place their task on a capability-to-limitation continuum, and respond with a targeted fix.
 
-Pass 2b type candidate awaiting a person: schema:Course. Motivating entity: "AI Capabilities and Limitations" (a named, free introductory Anthropic Partner Academy course on how generative AI behaves, companion to the 4D AI Fluency Framework course, with a stated curriculum of Next Token Prediction, Knowledge, Working Memory, Steerability, When Properties Collide and a Course Quiz). schema:Course's description/provider/syllabusSections/teaches/coursePrerequisites properties map onto the course's stated purpose, curriculum and companion relationship directly, whereas the installed schema:DefinedTerm would treat a specific named course as an abstract term and schema:HowTo would misread a curriculum as reader-followed steps; schema:EducationalOccupationalCredential's own granularity rule says a preparatory course is not the credential.
+## Generation Notes
+
+.wikicommit/entity/en/Course/ai-capabilities-and-limitations.md: the page this run wrote does not answer reader question 2 (who it is for — the roles or level of learner it targets).
+.wikicommit/entity/en/Course/ai-capabilities-and-limitations.md: the page this run wrote does not answer reader question 3 (what a learner should know or have before starting).
