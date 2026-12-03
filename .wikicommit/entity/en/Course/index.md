@@ -7,7 +7,15 @@ comments: false
 ---
 
 - [[Course/building-with-the-claude-api]]
+- [[Course/claude-certified-architect-foundations-prep-courses]]
+- [[Course/claude-certified-architect-professional-prep-course]]
+- [[Course/claude-certified-associate-foundations-prep-course]]
+- [[Course/claude-certified-developer-foundations-prep-course]]
+- [[Course/claude-certified-developer-professional-prep-courses]]
 - [[Course/claude-on-google-cloud]]
 - [[Course/claude-platform-101]]
+- [[Course/claude-platform-solution-design]]
 - [[Course/claude-with-amazon-bedrock]]
 - [[Course/introduction-to-model-context-protocol]]
+- [[Course/model-context-protocol-advanced-topics]]
+- [[Course/team-enablement-operational-productivity]]
