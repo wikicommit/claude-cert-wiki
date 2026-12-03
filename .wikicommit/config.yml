@@ -1,8 +1,8 @@
 wikicommit_version: "0.12.0"
 
 translation:
-  targets: []
-  primary_lang: ja
+  targets: [ja]
+  primary_lang: en
 
 # What this wiki is about — used to skip entities unrelated to the subject when a
 # source has already been taken in. This decides relevance only; two neighbouring
