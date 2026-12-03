@@ -1,0 +1,157 @@
+{
+  "skills": {
+    "wikicommit-ask": {
+      "commit": "865ae0bca127b1696218d8a100ec0d9a70960424",
+      "computedHash": "97017bb15cdfa121bcce3eb7dab72a3f4bcb8e2de702a71d8add3feed052e024",
+      "installMode": "copy",
+      "skillPath": ".claude/skills/wikicommit-ask/SKILL.md",
+      "source": "wikicommit/wikicommit",
+      "sourceType": "github"
+    },
+    "wikicommit-collect": {
+      "commit": "865ae0bca127b1696218d8a100ec0d9a70960424",
+      "computedHash": "cf7f98e7feca4136937f7efffeffc948c761bcdd4b3bafd68639c8ab24ca390c",
+      "installMode": "copy",
+      "skillPath": ".claude/skills/wikicommit-collect/SKILL.md",
+      "source": "wikicommit/wikicommit",
+      "sourceType": "github"
+    },
+    "wikicommit-fix": {
+      "commit": "865ae0bca127b1696218d8a100ec0d9a70960424",
+      "computedHash": "15f4ec70124f16d5f8ab294aed3f2fd485b7bf7fcc2427b667b20410a8feb8ff",
+      "installMode": "copy",
+      "skillPath": ".claude/skills/wikicommit-fix/SKILL.md",
+      "source": "wikicommit/wikicommit",
+      "sourceType": "github"
+    },
+    "wikicommit-generate": {
+      "commit": "865ae0bca127b1696218d8a100ec0d9a70960424",
+      "computedHash": "820c90771cb9edeef401c2d9ebda5fefee2267efda08ec1479fe0bd8d24006ef",
+      "installMode": "copy",
+      "skillPath": ".claude/skills/wikicommit-generate/SKILL.md",
+      "source": "wikicommit/wikicommit",
+      "sourceType": "github"
+    },
+    "wikicommit-init": {
+      "commit": "865ae0bca127b1696218d8a100ec0d9a70960424",
+      "computedHash": "58edb327b3511f08a4e2624ca04502eacf4409763c395c170c3037720fb2d700",
+      "installMode": "copy",
+      "skillPath": ".claude/skills/wikicommit-init/SKILL.md",
+      "source": "wikicommit/wikicommit",
+      "sourceType": "github"
+    },
+    "wikicommit-merge": {
+      "commit": "865ae0bca127b1696218d8a100ec0d9a70960424",
+      "computedHash": "212897e14fa797aad58ac9803fa5b92bd67cc213ef5bf7991f20f74f84e3b737",
+      "installMode": "copy",
+      "skillPath": ".claude/skills/wikicommit-merge/SKILL.md",
+      "source": "wikicommit/wikicommit",
+      "sourceType": "github"
+    },
+    "wikicommit-organize": {
+      "commit": "865ae0bca127b1696218d8a100ec0d9a70960424",
+      "computedHash": "e2e27bb7b31a1475e4f0de651b360c66205efaf28bf1b30abd4448f6bcc50425",
+      "installMode": "copy",
+      "skillPath": ".claude/skills/wikicommit-organize/SKILL.md",
+      "source": "wikicommit/wikicommit",
+      "sourceType": "github"
+    },
+    "wikicommit-quiz": {
+      "commit": "865ae0bca127b1696218d8a100ec0d9a70960424",
+      "computedHash": "ef5a08b02ef69de330b0c36417e8a08d0eb6727a8669c2f97a407ba48fa8550d",
+      "installMode": "copy",
+      "skillPath": ".claude/skills/wikicommit-quiz/SKILL.md",
+      "source": "wikicommit/wikicommit",
+      "sourceType": "github"
+    },
+    "wikicommit-reconcile": {
+      "commit": "865ae0bca127b1696218d8a100ec0d9a70960424",
+      "computedHash": "66fbac9d6b110d24d179cf595fbf17122bd70cd8ced5298f577373147ab49f7d",
+      "installMode": "copy",
+      "skillPath": ".claude/skills/wikicommit-reconcile/SKILL.md",
+      "source": "wikicommit/wikicommit",
+      "sourceType": "github"
+    },
+    "wikicommit-relate": {
+      "commit": "865ae0bca127b1696218d8a100ec0d9a70960424",
+      "computedHash": "5c045c9f96460cc2b760a8dce99c967c5fee0e0b005dda9c591db18b029e167c",
+      "installMode": "copy",
+      "skillPath": ".claude/skills/wikicommit-relate/SKILL.md",
+      "source": "wikicommit/wikicommit",
+      "sourceType": "github"
+    },
+    "wikicommit-remove": {
+      "commit": "865ae0bca127b1696218d8a100ec0d9a70960424",
+      "computedHash": "fa546cc05c352aeddf2738298d99292be2946b11c4742f898efe34ead291bf50",
+      "installMode": "copy",
+      "skillPath": ".claude/skills/wikicommit-remove/SKILL.md",
+      "source": "wikicommit/wikicommit",
+      "sourceType": "github"
+    },
+    "wikicommit-review": {
+      "commit": "865ae0bca127b1696218d8a100ec0d9a70960424",
+      "computedHash": "299013dbe1ac5c3c60ae9c661183b2d4e33cc243b774409f379c689838900c65",
+      "installMode": "copy",
+      "skillPath": ".claude/skills/wikicommit-review/SKILL.md",
+      "source": "wikicommit/wikicommit",
+      "sourceType": "github"
+    },
+    "wikicommit-schema-propose": {
+      "commit": "865ae0bca127b1696218d8a100ec0d9a70960424",
+      "computedHash": "3f9457cd06a6f23e07c790238fbea0b4de69bb9a6e627b0db0249951e9675214",
+      "installMode": "copy",
+      "skillPath": ".claude/skills/wikicommit-schema-propose/SKILL.md",
+      "source": "wikicommit/wikicommit",
+      "sourceType": "github"
+    },
+    "wikicommit-search": {
+      "commit": "865ae0bca127b1696218d8a100ec0d9a70960424",
+      "computedHash": "80daab853958bed9b8264c7f45ebde59d693b6f1b9c7265ca331a9c87e850fbf",
+      "installMode": "copy",
+      "skillPath": ".claude/skills/wikicommit-search/SKILL.md",
+      "source": "wikicommit/wikicommit",
+      "sourceType": "github"
+    },
+    "wikicommit-serve": {
+      "commit": "865ae0bca127b1696218d8a100ec0d9a70960424",
+      "computedHash": "c0f1b9cd4d2cb3232f091310a2326f87d7d86ee6ebaae77568aba90ca04a6a9e",
+      "installMode": "copy",
+      "skillPath": ".claude/skills/wikicommit-serve/SKILL.md",
+      "source": "wikicommit/wikicommit",
+      "sourceType": "github"
+    },
+    "wikicommit-status": {
+      "commit": "865ae0bca127b1696218d8a100ec0d9a70960424",
+      "computedHash": "aceb06e456ccda55e3a1364f02412748d377a7151d38e1b4d6f465604ffa115e",
+      "installMode": "copy",
+      "skillPath": ".claude/skills/wikicommit-status/SKILL.md",
+      "source": "wikicommit/wikicommit",
+      "sourceType": "github"
+    },
+    "wikicommit-synthesize": {
+      "commit": "865ae0bca127b1696218d8a100ec0d9a70960424",
+      "computedHash": "5521e938a8aa4bf75f5190b804ba529e4699abd2803e4cb8c5c6e0e7cd53184f",
+      "installMode": "copy",
+      "skillPath": ".claude/skills/wikicommit-synthesize/SKILL.md",
+      "source": "wikicommit/wikicommit",
+      "sourceType": "github"
+    },
+    "wikicommit-translate": {
+      "commit": "865ae0bca127b1696218d8a100ec0d9a70960424",
+      "computedHash": "5e15ba195104faffdb832bbdfa22e65465f04c3dc22e36b8add1bd7bcc263205",
+      "installMode": "copy",
+      "skillPath": ".claude/skills/wikicommit-translate/SKILL.md",
+      "source": "wikicommit/wikicommit",
+      "sourceType": "github"
+    },
+    "wikicommit-update": {
+      "commit": "865ae0bca127b1696218d8a100ec0d9a70960424",
+      "computedHash": "b4de0d626714182230de09b7d2e87226dafc951963e5b3a660a28dc27b289783",
+      "installMode": "copy",
+      "skillPath": ".claude/skills/wikicommit-update/SKILL.md",
+      "source": "wikicommit/wikicommit",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}
