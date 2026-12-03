@@ -2,14 +2,14 @@
 source:
   type: url
   url: 'https://anthropic-partners.skilljar.com/page/partner-certifications'
-  hash: sha256:d58c9e10007b5c68346d60583e4f269246ad7ee7ea41b0ee65b683f768187cb0
+  hash: sha256:a4863b5d752c2747c9bdeb776a92b9ccc8b2da26bf2a64887e2001a6640c3ecc
   license:
   lang: 'en'
 
 schema:
 status: generated
 last_generated_at: '2026-12-03'
-extracted_tokens: 2590
+extracted_tokens: 2582
 generated_pages:
   - .wikicommit/entity/en/EducationalOccupationalCredential/claude-certified-associate-foundations.md
   - .wikicommit/entity/en/EducationalOccupationalCredential/claude-certified-developer-foundations.md
@@ -20,7 +20,7 @@ failed_pages: []
 
 ## Summary
 
-The Anthropic Partner Academy's certifications page introduces Claude certifications, credentials built exclusively for Anthropic Partners that validate the skills behind designing, advising on and delivering Claude solutions. It describes three roles — Associate, Developer and Architect — and lists four certifications (Associate, Developer and Architect at Foundations level, and Architect at Professional level) with their prices of $99 to $175 USD, prep courses, exam guides and registration links. It also invites hands-on Claude experts to join an SME network that helps shape the assessments.
+The Anthropic Partner Academy's certifications page introduces Claude certifications, credentials built exclusively for Anthropic Partners that validate the skills behind designing, advising on and delivering Claude solutions. It describes three roles — Associate, Developer and Architect — and lists four certifications (Associate, Developer and Architect at Foundations level, and Architect at Professional level) with prices of $99 to $175 USD, prep courses, exam guides and registration links, noting that the Associate certification does not count toward Claude Partner Network tier eligibility. It also invites hands-on Claude experts to join an SME network that helps shape the assessments.
 
 ## Generation Notes
 
