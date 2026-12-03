@@ -7,6 +7,7 @@ comments: false
 ---
 
 - [[Course/accelerators-ip-contribution]]
+- [[Course/advanced-agent-architecture-and-orchestration]]
 - [[Course/building-with-the-claude-api]]
 - [[Course/claude-certified-architect-foundations-prep-courses]]
 - [[Course/claude-certified-architect-professional-prep-course]]
@@ -26,6 +27,9 @@ comments: false
 - [[Course/governance-risk-responsible-use]]
 - [[Course/introduction-to-model-context-protocol]]
 - [[Course/model-context-protocol-advanced-topics]]
+- [[Course/mso-foundations]]
+- [[Course/production-engineering-evals-security]]
+- [[Course/production-grade-prompting-agents-tool-use]]
 - [[Course/prompting-task-execution]]
 - [[Course/responsible-ai-safety-risk-for-architects]]
 - [[Course/stakeholder-engagement-lifecycle-gtm]]
