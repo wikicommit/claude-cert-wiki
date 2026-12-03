@@ -11,6 +11,9 @@ sources:
   - type: url
     url: 'https://anthropic-partners.skilljar.com/introduction-to-model-context-protocol'
     hash: sha256:1aee2eb843c1b1d10301cab08d76c2f8aff55f1906f461e53b2f8c1f34905049
+  - type: url
+    url: 'https://anthropic-partners.skilljar.com/model-context-protocol-advanced-topics'
+    hash: sha256:986c6c082786d5731422a7b1a882a517f056bdd2a8f7cd61c0aebf8fc463083f
 review_status: pending
 generated_at: "2026-12-03"
 generated_by: "claude-opus-5-5"
@@ -46,6 +49,25 @@ The course treats tools, resources and prompts as MCP's three core primitives an
 ## How clients and servers communicate
 
 According to the course, MCP's communication is transport-agnostic: clients and servers exchange a defined set of message types, and a request travels from a user's query through an MCP client to the external service and back to Claude. With the Python SDK, a server can define tools with decorators, using field descriptions and type hints instead of hand-written JSON schemas, and the MCP Server Inspector lets a developer test and debug a server in the browser. A client reading a resource handles its MIME type, for example JSON or plain text.
+
+Anthropic's course [[Course/model-context-protocol-advanced-topics|Model Context Protocol: Advanced Topics]] goes further into the message layer. MCP messages are either request–result pairs or one-way notifications, and either side can send them. The course describes two transports:
+
+| Transport | How messages travel |
+|---|---|
+| stdio | Over the standard input and output streams of client and server, starting with a required initialization handshake |
+| StreamableHTTP | Over HTTP, with Server-Sent Events (SSE) carrying messages from server to client, plus session management and two connections |
+
+On the HTTP transport, configuration flags affect what is possible, particularly requests that the server initiates and streaming. Running it stateless lets servers scale horizontally behind load balancers, and the course weighs the trade-offs between stateful and stateless configurations, treating the choice of transport as a matter of deployment requirements, needed functionality and scaling constraints.
+
+## Sampling, notifications and roots
+
+The same course also covers three capabilities beyond tools, resources and prompts:
+
+| Capability | What it does |
+|---|---|
+| Sampling | Lets a server request a language model call through the connected client, which moves the cost and complexity of AI calls from the server to the client |
+| Log and progress notifications | Give real-time feedback during long-running operations, using context objects, logging callbacks and progress reporting |
+| Roots | Grant a server access to particular directories only, setting a security boundary while keeping files easy for users to find |
 
 ## Errors from MCP tools
 
