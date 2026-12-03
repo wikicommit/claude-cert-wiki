@@ -6,7 +6,7 @@ tags: [claude-certifications, anthropic-partners]
 sources:
   - type: url
     url: 'https://anthropic-partners.skilljar.com/page/partner-certifications'
-    hash: sha256:d58c9e10007b5c68346d60583e4f269246ad7ee7ea41b0ee65b683f768187cb0
+    hash: sha256:a4863b5d752c2747c9bdeb776a92b9ccc8b2da26bf2a64887e2001a6640c3ecc
 review_status: pending
 generated_at: "2026-12-03"
 generated_by: "claude-opus-5-5"
