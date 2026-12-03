@@ -6,7 +6,7 @@ tags: [claude-certifications, anthropic-partners]
 sources:
   - type: url
     url: 'https://anthropic-partners.skilljar.com/page/partner-certifications'
-    hash: sha256:d58c9e10007b5c68346d60583e4f269246ad7ee7ea41b0ee65b683f768187cb0
+    hash: sha256:a4863b5d752c2747c9bdeb776a92b9ccc8b2da26bf2a64887e2001a6640c3ecc
   - type: url
     url: 'https://cc.sj-cdn.net/instructor/6nizmqk8tpzpfjvt6qmmav7rh/public/1794946250/Claude_Certified_Architect_-_Foundations_Exam_Guide.pdf'
     hash: sha256:6ea829e9b934f4d6ea743a15da1f7176dfd5231e0fefc2840f176cb6fde57c31
